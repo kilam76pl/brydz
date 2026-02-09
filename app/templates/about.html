@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+
+{% block title %}O Aplikacji - Brydż Online{% endblock %}
+
+{% block content %}
+<div class="content-page">
+    <h1>O Aplikacji</h1>
+
+    <h2>Brydż Online</h2>
+    <p>Aplikacja webowa do gry w brydża przeciwko zaawansowanemu AI.</p>
+
+    <h2>Technologie</h2>
+    <ul>
+        <li><strong>Backend:</strong> Python + Flask</li>
+        <li><strong>Frontend:</strong> HTML, CSS, JavaScript</li>
+        <li><strong>AI Engine:</strong> Ben (Neural Network-based Bridge AI)</li>
+        <li><strong>Biblioteka:</strong> bridgebots (struktury danych brydżowych)</li>
+    </ul>
+
+    <h2>Funkcje</h2>
+    <ul>
+        <li>✓ Pełna gra z licytacją i rozgrywką</li>
+        <li>✓ Zaawansowane AI oparte na sieciach neuronowych</li>
+        <li>✓ Trzy poziomy trudności (Easy, Medium, Hard)</li>
+        <li>✓ System podpowiedzi dla graczy</li>
+        <li>✓ Intuicyjny interfejs użytkownika</li>
+    </ul>
+
+    <h2>Rozwój</h2>
+    <p>Aplikacja jest w aktywnym rozwoju. Planowane funkcje:</p>
+    <ul>
+        <li>Historia gier i statystyki</li>
+        <li>Tryb tutorial z interaktywnymi lekcjami</li>
+        <li>Analiza rozdań po grze</li>
+        <li>Tryb multiplayer</li>
+    </ul>
+
+    <div class="mt-2 text-center">
+        <a href="{{ url_for('main.index') }}" class="btn btn-primary">Wróć do Strony Głównej</a>
+    </div>
+</div>
+{% endblock %}

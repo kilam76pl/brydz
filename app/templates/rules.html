@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+
+{% block title %}Reguły Brydża - Brydż Online{% endblock %}
+
+{% block content %}
+<div class="content-page">
+    <h1>Reguły Brydża</h1>
+
+    <h2>Podstawy</h2>
+    <p>Brydż to gra karciana dla 4 graczy w dwóch parach (N-S vs E-W). Każdy gracz otrzymuje 13 kart z talii 52 kart.</p>
+
+    <h2>Fazy Gry</h2>
+
+    <h3>1. Licytacja</h3>
+    <p>Gracze licytują, określając ile lew (z 13 możliwych) zobowiązują się wziąć oraz jaki kolor będzie atutem (lub bez atu - NT).</p>
+    <ul>
+        <li>Licytacja zaczyna się od 1♣ (7 lew z ♣ jako atut)</li>
+        <li>Każda następna odzywka musi być wyższa</li>
+        <li>Można pasować (Pass), kontrować (X) lub rekontrować (XX)</li>
+        <li>Licytacja kończy się po trzech pasach z rzędu</li>
+    </ul>
+
+    <h3>2. Rozgrywka</h3>
+    <p>Po zakończeniu licytacji:</p>
+    <ul>
+        <li><strong>Rozgrywający</strong> - gracz który pierwszy zalicytował ostateczny kontrakt w swojej parze</li>
+        <li><strong>Dziadek</strong> - partner rozgrywającego, odkrywa swoje karty</li>
+        <li><strong>Obrońcy</strong> - dwóch graczy przeciwnej pary</li>
+    </ul>
+
+    <p>Rozgrywka składa się z 13 lew. Gracz musi dochodzić do koloru. Jeśli nie ma koloru, może zagrać dowolną kartą (w tym atut).</p>
+
+    <h2>Punktacja</h2>
+    <p>Para rozgrywającego otrzymuje punkty jeśli zrealizuje kontrakt (weźmie tyle lew ile zadeklarowała).</p>
+    <p>W przeciwnym przypadku, obrońcy otrzymują punkty za wpadki.</p>
+
+    <h2>Korzystanie z Aplikacji</h2>
+    <p>W tej aplikacji:</p>
+    <ul>
+        <li>Ty grasz na pozycji <strong>South (S)</strong></li>
+        <li>Komputer gra na pozostałych trzech pozycjach</li>
+        <li>Możesz wybrać poziom trudności AI</li>
+        <li>Kliknij "Podpowiedź" aby zobaczyć sugerowane zagranie</li>
+    </ul>
+
+    <div class="mt-2 text-center">
+        <a href="{{ url_for('main.index') }}" class="btn btn-primary">Zagraj Teraz</a>
+    </div>
+</div>
+{% endblock %}
